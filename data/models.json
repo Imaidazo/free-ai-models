@@ -1,5 +1,5 @@
 {
-  "updated_at": "2027-01-01T12:22:53.671Z",
+  "updated_at": "2027-01-02T11:12:43.382Z",
   "total_free_models": 18,
   "scoring": {
     "code": "scoring/score.js",
@@ -124,7 +124,7 @@
       "data_use": "no-training",
       "retention": 55,
       "health": "ok",
-      "answering_now": false,
+      "answering_now": true,
       "zo_score": 76,
       "zo_rank": 2
     },
@@ -221,7 +221,7 @@
       "data_use": null,
       "retention": null,
       "health": "ok",
-      "answering_now": true,
+      "answering_now": false,
       "zo_score": 40,
       "zo_rank": 4
     },
@@ -257,7 +257,7 @@
       "arena": null,
       "hf": {
         "paramsB": 284.3,
-        "downloads": 6305,
+        "downloads": 6586,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -265,7 +265,7 @@
       ],
       "data_use": null,
       "retention": null,
-      "health": "sick",
+      "health": null,
       "answering_now": false,
       "zo_score": 32,
       "zo_rank": 5
@@ -390,7 +390,7 @@
       "kind": "chat",
       "rank": 8,
       "score": 21.3,
-      "quality": 23.9,
+      "quality": 23.8,
       "basis": "prior",
       "notes": [
         "unmeasured: prior from size and adoption",
@@ -401,7 +401,7 @@
       "arena": null,
       "hf": {
         "paramsB": 39.8,
-        "downloads": 12919,
+        "downloads": 12621,
         "pipelineTag": "text-generation"
       },
       "served_by": [
@@ -451,7 +451,7 @@
       "arena": null,
       "hf": {
         "paramsB": 124.5,
-        "downloads": 62558,
+        "downloads": 61185,
         "pipelineTag": "image-text-to-text"
       },
       "served_by": [
@@ -500,7 +500,7 @@
       ],
       "data_use": null,
       "retention": null,
-      "health": "sick",
+      "health": null,
       "answering_now": false,
       "zo_score": 13,
       "zo_rank": 10
@@ -540,7 +540,7 @@
       ],
       "data_use": null,
       "retention": null,
-      "health": "sick",
+      "health": null,
       "answering_now": false,
       "zo_score": 13,
       "zo_rank": 11
@@ -659,7 +659,7 @@
       "arena": null,
       "hf": {
         "paramsB": 1.7,
-        "downloads": 218220,
+        "downloads": 214231,
         "pipelineTag": "text-generation"
       },
       "served_by": [
